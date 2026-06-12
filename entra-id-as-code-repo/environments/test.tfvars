@@ -1,0 +1,9 @@
+tenant_id                   = "00000000-0000-0000-0000-000000000000"
+environment                 = "test"
+cloud_environment           = "usgovernment"
+organization_prefix         = "NGK"
+conditional_access_state    = "enabledForReportingButNotEnforced"
+trusted_locations           = []
+break_glass_upns            = []
+privileged_user_upns        = []
+guest_user_upns             = []

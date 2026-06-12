@@ -1,0 +1,5 @@
+{
+  "displayName": "CA004-Privileged-Access-Controls",
+  "state": "template-only",
+  "purpose": "Require phishing-resistant MFA, managed device, and trusted location where applicable."
+}

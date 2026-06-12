@@ -1,0 +1,5 @@
+{
+  "displayName": "CA002-Block-Legacy-Authentication",
+  "state": "enabledForReportingButNotEnforced",
+  "purpose": "Block legacy authentication clients that do not support modern authentication."
+}

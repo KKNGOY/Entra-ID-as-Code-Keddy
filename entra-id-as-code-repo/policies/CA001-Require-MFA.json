@@ -1,0 +1,5 @@
+{
+  "displayName": "CA001-Require-MFA-for-Privileged-Users",
+  "state": "enabledForReportingButNotEnforced",
+  "purpose": "Require MFA for privileged identities while excluding break-glass accounts."
+}

@@ -1,0 +1,5 @@
+{
+  "displayName": "CA005-Guest-Access-Governance",
+  "state": "enabledForReportingButNotEnforced",
+  "purpose": "Require MFA and enhanced monitoring for B2B guests."
+}

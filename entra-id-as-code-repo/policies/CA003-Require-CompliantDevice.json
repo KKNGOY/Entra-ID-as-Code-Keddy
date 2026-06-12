@@ -1,0 +1,5 @@
+{
+  "displayName": "CA003-Require-Compliant-Device",
+  "state": "template-only",
+  "purpose": "Use after Intune compliance policies and device join strategy are validated."
+}
